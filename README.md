@@ -1,4 +1,4 @@
-# Growth on a Finite Surface — Reproducibility Repository
+# Growth on a Finite Surface - Reproducibility Repository
 
 **Companion code for:** *Growth on a Finite Surface: Land Competition, Subsistence Requirements, and Regenerative Natural Capital*.
 
